@@ -1,0 +1,17 @@
+torch>=1.12.0
+torchvision>=0.13.0
+opencv-python
+mediapipe
+numpy
+onnx
+onnxruntime
+tensorboard
+flask
+librosa
+soundfile
+requests
+tqdm
+Pillow
+scikit-learn
+matplotlib
+onnxruntime
